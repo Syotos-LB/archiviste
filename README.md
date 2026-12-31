@@ -5,15 +5,10 @@
 **Toutes les images sont vraies, toutes les images sont fausses.**\
 **Toutes les données sont valides, toutes les données sont invalides.**
 
-Sept niveaux sous terre. Au troisième, des kilomètres d'archives : des millions d'images, de documents et d'enregistrements, dont une partie est perdue, corrompue ou non indexée. Au quatrième, un homme les observe et les classe.
-
-Une voix, quatorze minutes. Vous prenez sa place. Ce qu'il découvre, vous le découvrez avec lui, image après image.
-
-Peut-être reste-t-il un geste à faire. Il ne saura jamais s'il a fonctionné.
-
-> Je veux créer un monde dans lequel l'architecture raconte autant que les archives, où le son guide autant que l'image, et où le spectateur ne se contente pas d'écouter une histoire : il en devient temporairement le témoin et l'occupant.
->
-> — Syotos
+Sept niveaux sous terre.\
+Un archiviste, des millions d'images.\
+Une voix, quatorze minutes.\
+Vous prenez sa place.
 
 ## [Commencer](https://syotos-lb.github.io/archiviste/)
 
