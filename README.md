@@ -12,7 +12,7 @@ Le projet interroge la mémoire, la transmission, la responsabilité collective,
 >
 > — Syotos
 
-## [Commencer](https://syotos-lb.github.io/archiviste/)
+## [Commencer](https://syotos-lb.github.io/L-archiviste/)
 
 ## Avant de commencer
 
@@ -20,7 +20,8 @@ Le projet interroge la mémoire, la transmission, la responsabilité collective,
 - « Commencer » passe en plein écran (sur ordinateur, Échap pour en sortir).
 - Durée de la narration : 14 min 23 s. L'expérience dure plus longtemps si vous prenez des pauses.
 - Glissez pour regarder autour de vous.
-- Quand l'expérience vous y invite, marchez avec les flèches ou ZQSD (clavier), ou avec le pavé en bas à gauche (écran tactile).
+- Pour vous lever pendant le récit : le bouton « Se lever ». Pour marcher : les flèches ou ZQSD (clavier), ou le pavé en bas à gauche (écran tactile).
+- Si vous quittez la page (autre application, écran verrouillé), le récit s'arrête et reprend au même endroit à votre retour.
 - Une bonne connexion est conseillée : la narration seule pèse 14 Mo.
 
 ## Crédits
@@ -32,8 +33,8 @@ Le projet interroge la mémoire, la transmission, la responsabilité collective,
 - Monologue de la salle de repos : texte de Claude d'après un texte fourni par Laurent (sur Guy Debord, « La Société du spectacle », 1967) ; voix de synthèse Piper, voix SIWIS (données sous licence CC BY 4.0) ; sous-titres japonais de Claude, provisoires.
 - Bruit du clavier : synthèse. Police du télex : VT323 (Peter Hull, licence SIL OFL 1.1).
 - Musique : « Photophobia », Syotos. Radio : « Fréquence Résilience ».
-- Sanction : « Pinion », Nine Inch Nails (EP Broken, 1992). Fin sans le B1 : « There Are Other Worlds (They Have Not Told You Of) », Jan Jelinek avec The Exposures (album La Nouvelle Pauvreté, ~scape, 2003).
-- Fin avec le B1 : « There Are Other Worlds (They Have Not Told You Of) », dès l'écran NO SIGNAL et sous le générique.
+- Sanction : « Pinion », Nine Inch Nails (EP Broken, 1992). Fin du B2 (« Vous avez raté le protocole ») : « Attack of the Ants », Syotos, sous le générique. Sanction qui clôt l'expérience : « Vision », Syotos, jusque sous le générique.
+- Fin avec le B1 : « There Are Other Worlds (They Have Not Told You Of) », Jan Jelinek avec The Exposures (album La Nouvelle Pauvreté, ~scape, 2003), dès l'écran NO SIGNAL et sous le générique.
 - Ces musiques seront retirées sur simple demande des labels ou des ayants droit.
 - Vidéo du B1 : fournie par Laurent Bonhomme (générée avec Gemini, Google ; crédit à confirmer), montée en saccadé avec « END OF ARCHIVISTE », images libres de droits sur le dérèglement climatique réunies par Laurent Bonhomme (sources à préciser).
 - Salle blanche : « Vision », Syotos. Relevés climatiques : OMM (State of the Climate Update 2026), Copernicus (bulletin de novembre 2026), NOAA (Mauna Loa, valeur provisoire de la semaine du 6 décembre 2026), vérifiés le 16/12/2026.
@@ -49,7 +50,8 @@ Le projet interroge la mémoire, la transmission, la responsabilité collective,
 - Moniteur (v0.58) : images fournies par Laurent (pêcheurs, pêcheur seul (Gemini), affiche « SOS Maltraitance Animale » (3677, SNDA), manifestation « Pas de futur sans nature » (AFP), box des accusés) ; documents cités : H. S. Truman (1949), Nations unies (1961), J. Fourastié (1979), R. Carson (1962), rapport Meadows (1972), Le Nouvel Observateur (1972), FAO (2020), Crowther et al. (2015), TotalEnergies (2026), Premier ministre (2025), Santé publique France (2026), Inserm (2003), C. Allègre (2010), The Wall Street Journal (2012), CLINTEL (2019), vérifiés le 30/12/2026 ; télex, notes et coupures fictives : textes de Claude.
 - Chuchotements sur le cadmium (v0.59) : d'après Toute l'Europe (21 octobre 2026) et l'Anses (rapport du 25 mars 2026), chiffres vérifiés le 30/12/2026 ; voix allemandes de synthèse (Piper : Kerstin, Ramona, Thorsten, Karlsson) chuchotées ; textes de Claude.
 - Moniteur (v0.60) : images fournies par Laurent (couloir de cellules « Stasi Basement Hallway », cinéma en plein air, rayonnages d'archives), passées en noir et blanc ; articles cités : DeSmog (A. Barnett, 18 février 2025), La Tribune (S. Ambec et C. Crampes, 2 avril 2026) ; chiffres : OMM (State of the Climate Update for COP31, novembre 2026), vérifiés le 30/12/2026 ; télex : textes de Laurent et de Claude ; voix allemandes chuchotées de synthèse (Piper : Thorsten, Karlsson).
-- Développement : Claude (Anthropic), prototype v0.60.
+- Fin du B2 et sanction qui clôt l'expérience (v0.62) : générique ; mesures éco-égoïstes, textes de Claude, en miroir des mesures de la fin du B1.
+- Développement : Claude (Anthropic), prototype v0.62.
 
 ---
 
