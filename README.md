@@ -2,11 +2,14 @@
 
 *Un docu-fiction conçu par Syotos*
 
-L'ARCHIVISTE est une expérience documentaire immersive de 14 minutes, dans laquelle une voix raconte une histoire et où le spectateur traverse physiquement les espaces, les images et les traces qui la composent.
+**Toutes les images sont vraies, toutes les images sont fausses.**\
+**Toutes les données sont valides, toutes les données sont invalides.**
 
-L'ARCHIVISTE raconte l'histoire d'un homme travaillant dans un immense complexe souterrain organisé sur sept niveaux. Sa mission consiste à observer et à classer des images historiques conservées dans des archives gigantesques.
+Sept niveaux sous terre. Au troisième, des kilomètres d'archives : des millions d'images, de documents et d'enregistrements, dont une partie est perdue, corrompue ou non indexée. Au quatrième, un homme les observe et les classe.
 
-Le projet interroge la mémoire, la transmission, la responsabilité collective, la destruction environnementale et la possibilité d'agir face à l'effondrement.
+Une voix, quatorze minutes. Vous prenez sa place. Ce qu'il découvre, vous le découvrez avec lui, image après image.
+
+Peut-être reste-t-il un geste à faire. Il ne saura jamais s'il a fonctionné.
 
 > Je veux créer un monde dans lequel l'architecture raconte autant que les archives, où le son guide autant que l'image, et où le spectateur ne se contente pas d'écouter une histoire : il en devient temporairement le témoin et l'occupant.
 >
