@@ -12,7 +12,7 @@ Le projet interroge la mémoire, la transmission, la responsabilité collective,
 >
 > — Syotos
 
-## [Commencer](https://syotos-lb.github.io/L-archiviste/)
+## [Commencer](https://syotos-lb.github.io/archiviste/)
 
 ## Avant de commencer
 
